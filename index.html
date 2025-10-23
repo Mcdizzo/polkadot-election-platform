@@ -570,8 +570,8 @@
         // Initialize Polkadot API
         async function initializePolkadotAPI() {
             try {
-                // Connect to Westend testnet (for testing)
-                const wsProvider = new polkadotApi.WsProvider('wss://westend-rpc.polkadot.io');
+                // Connect to Rococo testnet (for testing)
+                const wsProvider = new polkadotApi.WsProvider('wss://rococo-rpc.polkadot.io');
                 polkadotApi = await polkadotApi.ApiPromise.create({ provider: wsProvider });
                 isApiConnected = true;
                 console.log('Connected to Polkadot network:', polkadotApi.runtimeVersion);
