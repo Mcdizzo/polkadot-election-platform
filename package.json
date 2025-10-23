@@ -1,0 +1,31 @@
+{
+  "name": "polkadot-election-platform",
+  "version": "1.0.0",
+  "description": "Secure and transparent election voting platform built on Polkadot",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "polkadot",
+    "blockchain",
+    "voting",
+    "election",
+    "democracy",
+    "web3",
+    "substrate"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/polkadot-election-platform.git"
+  },
+  "dependencies": {
+    "@polkadot/api": "^10.0.0",
+    "@polkadot/extension-dapp": "^0.44.0",
+    "@polkadot/util": "^13.5.7",
+    "@polkadot/util-crypto": "^13.5.7"
+  }
+}
